@@ -4,6 +4,8 @@ const navLinks = document.querySelector(".nav-links");
 const timelineItems = [...document.querySelectorAll(".timeline-item")];
 const timelineProgress = document.querySelector("#timelineProgress");
 const tourButton = document.querySelector("#tourButton");
+const projectCards = [...document.querySelectorAll(".project-card")];
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 
@@ -36,6 +38,24 @@ const timelineObserver = new IntersectionObserver(
 );
 
 timelineItems.forEach((item) => timelineObserver.observe(item));
+
+projectCards.forEach((card) => {
+  if (prefersReducedMotion) return;
+
+  card.addEventListener("pointermove", (event) => {
+    if (event.pointerType === "touch") return;
+    const bounds = card.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+    const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+    card.style.setProperty("--tilt-x", `${-y * 8}deg`);
+    card.style.setProperty("--tilt-y", `${x * 8}deg`);
+  });
+
+  card.addEventListener("pointerleave", () => {
+    card.style.removeProperty("--tilt-x");
+    card.style.removeProperty("--tilt-y");
+  });
+});
 
 let tourTimer;
 tourButton.addEventListener("click", () => {
