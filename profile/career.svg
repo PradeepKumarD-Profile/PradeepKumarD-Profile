@@ -16,6 +16,14 @@
     .date {font-size:12px;font-weight:700;letter-spacing:.8px;fill:#7fa3b5}
     .job {font-size:17px;font-weight:750}
     .company {font-size:13px;fill:#ffd166}
+    .timeline-progress {stroke:url(#accent);stroke-width:3;stroke-linecap:round;stroke-dasharray:418;stroke-dashoffset:418;animation:draw-timeline 12s linear infinite}
+    .timeline-runner {fill:#edf7fb;filter:drop-shadow(0 0 5px #43e6c3)}
+    .play-button {cursor:pointer}
+    .play-button:hover rect {fill:#12374a}
+    @keyframes draw-timeline {to {stroke-dashoffset:0}}
+    @media (prefers-reduced-motion: reduce) {
+      .timeline-progress {stroke-dashoffset:0;animation:none}
+    }
   </style>
 </defs>
 <rect width="1000" height="700" rx="22" fill="url(#bg)"/>
@@ -35,13 +43,17 @@
 <g>
   <rect x="680" y="420" width="220" height="44" rx="22" fill="#0d2635" stroke="#43e6c3" stroke-opacity="0.35"/>
   <circle cx="703" cy="442" r="5" fill="#43e6c3"/>
-  <text x="718" y="447" font-size="14" font-weight="700">18+ Years Experience</text>
+  <text x="718" y="447" font-size="14" font-weight="700">12.5 Years Experience</text>
   <rect x="680" y="476" width="220" height="44" rx="22" fill="#0d2635" stroke="#68a8ff" stroke-opacity="0.35"/>
   <circle cx="703" cy="498" r="5" fill="#68a8ff"/>
   <text x="718" y="503" font-size="14" font-weight="700">DevOps &amp; Cloud</text>
 </g>
 
 <line x1="130" y1="198" x2="130" y2="616" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+<line class="timeline-progress" x1="130" y1="198" x2="130" y2="616"/>
+<circle class="timeline-runner" cx="130" cy="198" r="5">
+  <animateMotion dur="12s" repeatCount="indefinite" path="M 0 0 V 418" calcMode="linear"/>
+</circle>
 
 <g transform="translate(130 198)"><circle r="9" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><text class="date" x="28" y="-4">MAR 2008 – NOV 2014</text><text class="job" x="28" y="18">Senior Test Engineer</text><text class="company" x="28" y="38">Wipro Technologies</text></g>
 <g transform="translate(130 278)"><circle r="9" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><text class="date" x="28" y="-4">NOV 2014 – SEP 2016</text><text class="job" x="28" y="18">Technical Lead</text><text class="company" x="28" y="38">HCL Technologies</text></g>
@@ -49,4 +61,12 @@
 <g transform="translate(130 438)"><circle r="9" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><text class="date" x="28" y="-4">JAN 2019 – JUN 2019</text><text class="job" x="28" y="18">Senior Solution Integrator</text><text class="company" x="28" y="38">Ericsson</text></g>
 <g transform="translate(130 518)"><circle r="9" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><text class="date" x="28" y="-4">NOV 2024 – NOV 2025</text><text class="job" x="28" y="18">Technical Lead</text><text class="company" x="28" y="38">HCL Tech</text></g>
 <g transform="translate(130 606)"><circle r="12" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><circle r="5" fill="#43e6c3"/><text class="date" x="28" y="-12" fill="#43e6c3">DEC 2025 – PRESENT</text><text class="job" x="28" y="10">Senior DevOps Engineer</text><text class="company" x="28" y="30">Bayer Innovation Science Private Limited</text></g>
+
+<a href="https://raw.githubusercontent.com/PradeepKumarD-Profile/PradeepKumarD-Profile/main/profile/career.svg" target="_self" aria-label="Play or replay the career timeline">
+  <g class="play-button">
+    <rect x="680" y="542" width="220" height="44" rx="22" fill="#0d2635" stroke="#43e6c3" stroke-opacity="0.5"/>
+    <path d="M699 553 L699 575 L716 564 Z" fill="#43e6c3"/>
+    <text x="728" y="569" font-size="14" font-weight="700">PLAY TIMELINE</text>
+  </g>
+</a>
 </svg>
