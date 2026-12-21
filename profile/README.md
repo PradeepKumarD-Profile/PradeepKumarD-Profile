@@ -2,4 +2,4 @@
 
 Senior DevOps Engineer
 
-![Career timeline of Pradeep Kumar D](https://raw.githubusercontent.com/PradeepKumarD-Profile/.github/main/profile/career.svg)
+![Career timeline of Pradeep Kumar D](./career.svg)
