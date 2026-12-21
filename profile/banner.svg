@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Pradeep Kumar D — Senior DevOps Engineer</title>
+  <desc id="description">Cloud platforms, DevOps automation, and reliable delivery.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07131f"/>
+      <stop offset=".58" stop-color="#102c40"/>
+      <stop offset="1" stop-color="#0b1b27"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#43e6c3"/>
+      <stop offset="1" stop-color="#68a8ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#43e6c3" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#43e6c3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#background)"/>
+  <circle cx="1000" cy="170" r="260" fill="url(#glow)"/>
+  <path d="M0 300C220 250 390 360 640 300s390-65 560-15v75H0z" fill="#07101a" opacity=".58"/>
+  <g fill="none" stroke="#68a8ff" opacity=".2">
+    <circle cx="1000" cy="170" r="128"/>
+    <circle cx="1000" cy="170" r="158" stroke-dasharray="4 10"/>
+    <circle cx="1000" cy="170" r="188" opacity=".55"/>
+  </g>
+  <circle cx="1000" cy="12" r="5" fill="#43e6c3"/>
+  <circle cx="1148" cy="170" r="4" fill="#68a8ff"/>
+  <path d="M818 273h364" stroke="url(#accent)" stroke-width="1" opacity=".55"/>
+  <text x="76" y="98" fill="#43e6c3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4">CLOUD · PLATFORM · AUTOMATION</text>
+  <text x="72" y="177" fill="#edf7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="60" font-weight="800" letter-spacing="-2">Pradeep Kumar D</text>
+  <text x="76" y="219" fill="#9eb9c8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21">Senior DevOps Engineer</text>
+  <text x="76" y="268" fill="#edf7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="1">BUILDING RELIABLE SYSTEMS, ONE AUTOMATION AT A TIME</text>
+  <g transform="translate(974 143)">
+    <circle r="50" fill="#0d2635" stroke="#43e6c3" stroke-opacity=".6"/>
+    <text y="12" text-anchor="middle" fill="#edf7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="800">PK</text>
+  </g>
+</svg>
