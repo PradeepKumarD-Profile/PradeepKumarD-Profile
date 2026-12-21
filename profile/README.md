@@ -1,5 +1,5 @@
 # Hi, I’m Pradeep Kumar D
 
-Senior DevOps Engineer
+**Senior DevOps Engineer** focused on cloud platforms, DevOps automation, and reliable delivery.
 
-![Career timeline of Pradeep Kumar D](./career.svg)
+<img src="./career.svg" alt="Animated career portfolio of Pradeep Kumar D" width="100%">
