@@ -53,7 +53,7 @@ I work across infrastructure, delivery pipelines, and platform operations to hel
 | :-- | :-- | :-- |
 | **Dec 2025 – Present** | Senior DevOps Engineer | Bayer Innovation Science Private Limited |
 | **Nov 2024 – Nov 2025** | Technical Lead | HCL Tech |
-| **Jan 2019 – Jun 2019** | Senior Solution Integrator | Ericsson |
+| **Jan 2019 – Jun 2019** | Senior Solution Integrator | Ericsson India Global Services Private Limited |
 | **Apr 2017 – Oct 2018** | IT Specialist Officer | OBC |
 | **Nov 2014 – Sep 2016** | Technical Lead | HCL Technologies |
 | **Mar 2008 – Nov 2014** | Senior Test Engineer | Wipro Technologies |
