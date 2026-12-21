@@ -16,7 +16,9 @@
 
 **Senior DevOps Engineer** focused on cloud platforms, DevOps automation, and reliable delivery.
 
-I work across infrastructure, delivery pipelines, and platform operations to help teams ship software consistently and run it with confidence.
+I build and operate containerized platforms, CI/CD pipelines, infrastructure as code, and production monitoring systems across AWS, Kubernetes, Docker, and Jenkins.
+
+My experience spans telecom and banking environments, quality engineering, network operations, and DevOps. I bring hands-on depth across cloud infrastructure, deployment automation, troubleshooting, documentation, and technical leadership.
 
 <br />
 
@@ -47,6 +49,29 @@ I work across infrastructure, delivery pipelines, and platform operations to hel
 
 <br />
 
+## Core expertise
+
+| Area | Technologies |
+| :-- | :-- |
+| Cloud | AWS (VPC, EC2, ELB, RDS, S3, IAM), AWS CloudFormation, EKS |
+| Containers & orchestration | Docker, Kubernetes, Helm, Docker Compose, Docker Swarm |
+| CI/CD & DevOps | Jenkins, GitHub Actions, GitLab, Maven, Nexus, SonarQube |
+| Automation & configuration | Shell scripting, Python, Ansible |
+| Observability | Prometheus, Grafana |
+| Platforms | Linux, Ubuntu, RHEL, UNIX, Solaris, Apache, Nginx, Tomcat |
+
+<br />
+
+## Selected project highlights
+
+- Designed and implemented end-to-end CI/CD pipelines for a multi-tier microservice application, including build, testing, artifact storage, and deployment.
+- Created AWS EKS clusters and provisioned networking infrastructure with AWS CloudFormation, including VPCs, subnets, route tables, and internet gateways.
+- Deployed and maintained Kubernetes workloads using manifests, `kubectl`, Helm charts, probes, and horizontal pod autoscaling.
+- Implemented Docker image workflows and containerized application delivery through Jenkins.
+- Monitored platform health and application performance using Prometheus and Grafana.
+
+<br />
+
 ## The path so far
 
 | Dates | Role | Organization |
@@ -64,6 +89,6 @@ I work across infrastructure, delivery pipelines, and platform operations to hel
 
 **Make it work. Make it reliable. Make it last.**
 
-<sub><a href="profile/career.svg">View the animated career timeline</a> · <a href="https://github.com/PradeepKumarD-Profile">Find me on GitHub</a></sub>
+<sub><a href="profile/career.svg">View the animated career timeline</a> · <a href="https://github.com/PradeepKumarD-Profile">GitHub</a> · <a href="https://www.linkedin.com/in/pradeep-kumar-d-659b444a">LinkedIn</a> · <a href="mailto:pradee030@gmail.com">Email</a></sub>
 
 </div>
