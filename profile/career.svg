@@ -16,13 +16,23 @@
     .date {font-size:12px;font-weight:700;letter-spacing:.8px;fill:#7fa3b5}
     .job {font-size:17px;font-weight:750}
     .company {font-size:13px;fill:#ffd166}
-    .timeline-progress {stroke:url(#accent);stroke-width:3;stroke-linecap:round;stroke-dasharray:418;stroke-dashoffset:418;animation:draw-timeline 12s linear infinite}
+    .career-card {opacity:0;animation:reveal-card 9s ease-in-out infinite}
+    .career-card:nth-of-type(1) {animation-delay:0s}
+    .career-card:nth-of-type(2) {animation-delay:.8s}
+    .career-card:nth-of-type(3) {animation-delay:1.6s}
+    .career-card:nth-of-type(4) {animation-delay:2.4s}
+    .career-card:nth-of-type(5) {animation-delay:3.2s}
+    .career-card:nth-of-type(6) {animation-delay:4s}
     .timeline-runner {fill:#edf7fb;filter:drop-shadow(0 0 5px #43e6c3)}
     .play-button {cursor:pointer}
     .play-button:hover rect {fill:#12374a}
-    @keyframes draw-timeline {to {stroke-dashoffset:0}}
+    @keyframes reveal-card {
+      0%,8% {opacity:0;transform:translateY(8px)}
+      18%,88% {opacity:1;transform:translateY(0)}
+      100% {opacity:0;transform:translateY(-4px)}
+    }
     @media (prefers-reduced-motion: reduce) {
-      .timeline-progress {stroke-dashoffset:0;animation:none}
+      .career-card {opacity:1;animation:none}
     }
   </style>
 </defs>
@@ -49,18 +59,62 @@
   <text x="718" y="503" font-size="14" font-weight="700">DevOps &amp; Cloud</text>
 </g>
 
-<line x1="130" y1="198" x2="130" y2="616" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-<line class="timeline-progress" x1="130" y1="198" x2="130" y2="616"/>
-<circle class="timeline-runner" cx="130" cy="198" r="5">
-  <animateMotion dur="12s" repeatCount="indefinite" path="M 0 0 V 418" calcMode="linear"/>
-</circle>
+<g fill="none" stroke="#43e6c3" stroke-width="2" stroke-opacity="0.32">
+  <path d="M320 250 C300 280 360 278 340 310"/>
+  <path d="M340 365 C360 395 300 390 320 420"/>
+  <path d="M320 475 C300 505 360 500 340 532"/>
+  <circle cx="320" cy="250" r="5" fill="#43e6c3"/>
+  <circle cx="340" cy="365" r="5" fill="#43e6c3"/>
+  <circle cx="320" cy="475" r="5" fill="#43e6c3"/>
+</g>
 
-<g transform="translate(130 198)"><circle r="9" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><text class="date" x="28" y="-4">MAR 2008 – NOV 2014</text><text class="job" x="28" y="18">Senior Test Engineer</text><text class="company" x="28" y="38">Wipro Technologies</text></g>
-<g transform="translate(130 278)"><circle r="9" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><text class="date" x="28" y="-4">NOV 2014 – SEP 2016</text><text class="job" x="28" y="18">Technical Lead</text><text class="company" x="28" y="38">HCL Technologies</text></g>
-<g transform="translate(130 358)"><circle r="9" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><text class="date" x="28" y="-4">APR 2017 – OCT 2018</text><text class="job" x="28" y="18">IT Specialist Officer</text><text class="company" x="28" y="38">OBC</text></g>
-<g transform="translate(130 438)"><circle r="9" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><text class="date" x="28" y="-4">JAN 2019 – JUN 2019</text><text class="job" x="28" y="18">Senior Solution Integrator</text><text class="company" x="28" y="38">Ericsson India Global Services Private Limited</text></g>
-<g transform="translate(130 518)"><circle r="9" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><text class="date" x="28" y="-4">NOV 2024 – NOV 2025</text><text class="job" x="28" y="18">Technical Lead</text><text class="company" x="28" y="38">HCL Tech</text></g>
-<g transform="translate(130 606)"><circle r="12" fill="#07131f" stroke="#43e6c3" stroke-width="4"/><circle r="5" fill="#43e6c3"/><text class="date" x="28" y="-12" fill="#43e6c3">DEC 2025 – PRESENT</text><text class="job" x="28" y="10">Senior DevOps Engineer</text><text class="company" x="28" y="30">Bayer Innovation Science Private Limited</text></g>
+<g class="career-card">
+  <rect x="48" y="185" width="272" height="130" rx="18" fill="#0d2635" stroke="#43e6c3" stroke-opacity="0.38"/>
+  <rect x="48" y="185" width="6" height="130" rx="3" fill="#43e6c3"/>
+  <text class="date" x="72" y="217">MAR 2008 – NOV 2014</text>
+  <text class="job" x="72" y="247">Senior Test Engineer</text>
+  <text class="company" x="72" y="274">Wipro Technologies</text>
+</g>
+
+<g class="career-card">
+  <rect x="340" y="185" width="272" height="130" rx="18" fill="#0d2635" stroke="#68a8ff" stroke-opacity="0.38"/>
+  <rect x="340" y="185" width="6" height="130" rx="3" fill="#68a8ff"/>
+  <text class="date" x="364" y="217">NOV 2014 – SEP 2016</text>
+  <text class="job" x="364" y="247">Technical Lead</text>
+  <text class="company" x="364" y="274">HCL Technologies</text>
+</g>
+
+<g class="career-card">
+  <rect x="48" y="335" width="272" height="130" rx="18" fill="#0d2635" stroke="#43e6c3" stroke-opacity="0.38"/>
+  <rect x="48" y="335" width="6" height="130" rx="3" fill="#43e6c3"/>
+  <text class="date" x="72" y="367">APR 2017 – OCT 2018</text>
+  <text class="job" x="72" y="397">IT Specialist Officer</text>
+  <text class="company" x="72" y="424">OBC</text>
+</g>
+
+<g class="career-card">
+  <rect x="340" y="335" width="272" height="130" rx="18" fill="#0d2635" stroke="#68a8ff" stroke-opacity="0.38"/>
+  <rect x="340" y="335" width="6" height="130" rx="3" fill="#68a8ff"/>
+  <text class="date" x="364" y="367">JAN 2019 – JUN 2019</text>
+  <text class="job" x="364" y="397">Senior Solution Integrator</text>
+  <text class="company" x="364" y="424">Ericsson India Global Services</text>
+</g>
+
+<g class="career-card">
+  <rect x="48" y="485" width="272" height="130" rx="18" fill="#0d2635" stroke="#43e6c3" stroke-opacity="0.38"/>
+  <rect x="48" y="485" width="6" height="130" rx="3" fill="#43e6c3"/>
+  <text class="date" x="72" y="517">NOV 2024 – NOV 2025</text>
+  <text class="job" x="72" y="547">Technical Lead</text>
+  <text class="company" x="72" y="574">HCL Tech</text>
+</g>
+
+<g class="career-card">
+  <rect x="340" y="485" width="272" height="130" rx="18" fill="#132f3f" stroke="#43e6c3" stroke-width="2"/>
+  <rect x="340" y="485" width="6" height="130" rx="3" fill="#43e6c3"/>
+  <text class="date" x="364" y="517" fill="#43e6c3">DEC 2025 – PRESENT</text>
+  <text class="job" x="364" y="547">Senior DevOps Engineer</text>
+  <text class="company" x="364" y="574">Bayer Innovation Science</text>
+</g>
 
 <a href="https://raw.githubusercontent.com/PradeepKumarD-Profile/PradeepKumarD-Profile/main/profile/career.svg" target="_self" aria-label="Play or replay the career timeline">
   <g class="play-button">
